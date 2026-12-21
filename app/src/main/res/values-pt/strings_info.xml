@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_info">InfoTile: hora, calendário, fotos e mais</string>
+    <string name="info_default_label">InfoTile</string>
+    <string name="info_title">InfoTile</string>
+    <string name="info_pace_slow">Lenta</string>
+    <string name="info_pace_normal">Normal</string>
+    <string name="info_pace_fast">Rápida</string>
+    <string name="info_zone_phone">do telefone</string>
+    <string name="info_album">Fotos de: %1$s</string>
+    <string name="info_album_latest">as últimas do telefone</string>
+    <string name="info_album_reset">Usar as últimas fotos do telefone</string>
+    <string name="info_done">Concluído</string>
+</resources>

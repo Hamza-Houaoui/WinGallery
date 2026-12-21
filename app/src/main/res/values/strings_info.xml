@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_info">InfoTile: time, calendar, photos and more</string>
+    <string name="info_default_label">InfoTile</string>
+    <string name="info_title">InfoTile</string>
+    <string name="info_pace_slow">Slow</string>
+    <string name="info_pace_normal">Normal</string>
+    <string name="info_pace_fast">Fast</string>
+    <string name="info_zone_phone">the phone\'s</string>
+    <string name="info_album">Photos from: %1$s</string>
+    <string name="info_album_latest">the latest of the phone</string>
+    <string name="info_album_reset">Use the latest photos of the phone</string>
+    <string name="info_done">Done</string>
+</resources>
